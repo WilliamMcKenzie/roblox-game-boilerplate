@@ -1,0 +1,1051 @@
+{
+  "ClassName": "ScreenGui",
+  "Properties": {
+    "ResetOnSpawn": false,
+    "IgnoreGuiInset": false,
+    "ZIndexBehavior": "Sibling"
+  },
+  "Children": [
+    {
+      "Name": "Fade",
+      "ClassName": "Frame",
+      "Properties": {
+        "BackgroundColor3": [
+          0.0235,
+          0.0157,
+          0.0314
+        ],
+        "BackgroundTransparency": 1,
+        "BorderSizePixel": 0,
+        "Size": {
+          "UDim2": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              200
+            ]
+          ]
+        },
+        "Position": {
+          "UDim2": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -100
+            ]
+          ]
+        },
+        "ZIndex": 0
+      }
+    },
+    {
+      "Name": "Wallet",
+      "ClassName": "Frame",
+      "Properties": {
+        "BackgroundColor3": [
+          0.1333,
+          0.0784,
+          0.0549
+        ],
+        "BackgroundTransparency": 0.12,
+        "BorderSizePixel": 0,
+        "AnchorPoint": {
+          "Vector2": [
+            0,
+            0.5
+          ]
+        },
+        "Position": {
+          "UDim2": [
+            [
+              0,
+              16
+            ],
+            [
+              0.4,
+              0
+            ]
+          ]
+        },
+        "Size": {
+          "UDim2": [
+            [
+              0,
+              176
+            ],
+            [
+              0,
+              76
+            ]
+          ]
+        }
+      },
+      "Children": [
+        {
+          "Name": "Corner",
+          "ClassName": "UICorner",
+          "Properties": {
+            "CornerRadius": {
+              "UDim": [
+                0,
+                12
+              ]
+            }
+          }
+        },
+        {
+          "Name": "Stroke",
+          "ClassName": "UIStroke",
+          "Properties": {
+            "Color": [
+              1.0,
+              0.6667,
+              0.1961
+            ],
+            "Thickness": 2.5,
+            "ApplyStrokeMode": "Border"
+          }
+        },
+        {
+          "Name": "Gem",
+          "ClassName": "Frame",
+          "Properties": {
+            "AnchorPoint": {
+              "Vector2": [
+                0.5,
+                0.5
+              ]
+            },
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  34
+                ],
+                [
+                  0,
+                  29
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  0,
+                  23
+                ],
+                [
+                  0,
+                  23
+                ]
+              ]
+            },
+            "Rotation": 45,
+            "BackgroundColor3": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "BorderSizePixel": 0
+          },
+          "Children": [
+            {
+              "Name": "Corner",
+              "ClassName": "UICorner",
+              "Properties": {
+                "CornerRadius": {
+                  "UDim": [
+                    0,
+                    5
+                  ]
+                }
+              }
+            },
+            {
+              "Name": "Shine",
+              "ClassName": "UIGradient",
+              "Properties": {
+                "Rotation": 60,
+                "Color": {
+                  "ColorSequence": {
+                    "keypoints": [
+                      {
+                        "time": 0,
+                        "color": [
+                          1.0,
+                          0.8863,
+                          0.5098
+                        ]
+                      },
+                      {
+                        "time": 0.5,
+                        "color": [
+                          1.0,
+                          0.6275,
+                          0.1373
+                        ]
+                      },
+                      {
+                        "time": 1,
+                        "color": [
+                          0.7686,
+                          0.3373,
+                          0.0392
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "Name": "Stroke",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  1.0,
+                  0.8824,
+                  0.5882
+                ],
+                "Thickness": 1.5,
+                "ApplyStrokeMode": "Border"
+              }
+            }
+          ]
+        },
+        {
+          "Name": "AmountHolder",
+          "ClassName": "Frame",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  60
+                ],
+                [
+                  0,
+                  8
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  -68
+                ],
+                [
+                  0,
+                  40
+                ]
+              ]
+            }
+          },
+          "Children": [
+            {
+              "Name": "AmountScale",
+              "ClassName": "UIScale",
+              "Properties": {
+                "Scale": 1
+              }
+            },
+            {
+              "Name": "Amount",
+              "ClassName": "TextLabel",
+              "Properties": {
+                "BackgroundTransparency": 1,
+                "Position": {
+                  "UDim2": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ]
+                },
+                "Size": {
+                  "UDim2": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                },
+                "FontFace": {
+                  "family": "rbxasset://fonts/families/FredokaOne.json",
+                  "weight": "Regular",
+                  "style": "Normal"
+                },
+                "TextSize": 30,
+                "TextColor3": [
+                  1.0,
+                  0.8039,
+                  0.3725
+                ],
+                "Text": "0",
+                "TextXAlignment": "Left"
+              },
+              "Children": [
+                {
+                  "Name": "Outline",
+                  "ClassName": "UIStroke",
+                  "Properties": {
+                    "Color": [
+                      0.0784,
+                      0.0392,
+                      0.0235
+                    ],
+                    "Thickness": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "ToolName",
+          "ClassName": "TextLabel",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  16
+                ],
+                [
+                  0,
+                  48
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  -28
+                ],
+                [
+                  0,
+                  20
+                ]
+              ]
+            },
+            "FontFace": {
+              "family": "rbxasset://fonts/families/FredokaOne.json",
+              "weight": "Regular",
+              "style": "Normal"
+            },
+            "TextSize": 16,
+            "TextColor3": [
+              1.0,
+              0.9412,
+              0.8392
+            ],
+            "Text": "Torch",
+            "TextXAlignment": "Left"
+          },
+          "Children": [
+            {
+              "Name": "Outline",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  0.0784,
+                  0.0392,
+                  0.0235
+                ],
+                "Thickness": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Progress",
+      "ClassName": "Frame",
+      "Properties": {
+        "BackgroundColor3": [
+          0.1333,
+          0.0784,
+          0.0549
+        ],
+        "BackgroundTransparency": 0.12,
+        "BorderSizePixel": 0,
+        "AnchorPoint": {
+          "Vector2": [
+            0.5,
+            0
+          ]
+        },
+        "Position": {
+          "UDim2": [
+            [
+              0.5,
+              0
+            ],
+            [
+              0,
+              14
+            ]
+          ]
+        },
+        "Size": {
+          "UDim2": [
+            [
+              0.34,
+              0
+            ],
+            [
+              0,
+              26
+            ]
+          ]
+        }
+      },
+      "Children": [
+        {
+          "Name": "Corner",
+          "ClassName": "UICorner",
+          "Properties": {
+            "CornerRadius": {
+              "UDim": [
+                0,
+                13
+              ]
+            }
+          }
+        },
+        {
+          "Name": "Stroke",
+          "ClassName": "UIStroke",
+          "Properties": {
+            "Color": [
+              1.0,
+              0.6667,
+              0.1961
+            ],
+            "Thickness": 2.5,
+            "ApplyStrokeMode": "Border"
+          }
+        },
+        {
+          "Name": "Limit",
+          "ClassName": "UISizeConstraint",
+          "Properties": {
+            "MinSize": {
+              "Vector2": [
+                230,
+                26
+              ]
+            },
+            "MaxSize": {
+              "Vector2": [
+                440,
+                26
+              ]
+            }
+          }
+        },
+        {
+          "Name": "Track",
+          "ClassName": "Frame",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  4
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  -8
+                ],
+                [
+                  1,
+                  -8
+                ]
+              ]
+            }
+          },
+          "Children": [
+            {
+              "Name": "Fill",
+              "ClassName": "Frame",
+              "Properties": {
+                "BackgroundColor3": [
+                  1.0,
+                  0.6667,
+                  0.1961
+                ],
+                "BorderSizePixel": 0,
+                "Size": {
+                  "UDim2": [
+                    [
+                      0.02,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                }
+              },
+              "Children": [
+                {
+                  "Name": "Corner",
+                  "ClassName": "UICorner",
+                  "Properties": {
+                    "CornerRadius": {
+                      "UDim": [
+                        0,
+                        9
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Distance",
+          "ClassName": "TextLabel",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "FontFace": {
+              "family": "rbxasset://fonts/families/FredokaOne.json",
+              "weight": "Regular",
+              "style": "Normal"
+            },
+            "TextSize": 16,
+            "TextColor3": [
+              1.0,
+              0.9412,
+              0.8392
+            ],
+            "Text": "KEY",
+            "ZIndex": 2
+          },
+          "Children": [
+            {
+              "Name": "Outline",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  0.0784,
+                  0.0392,
+                  0.0235
+                ],
+                "Thickness": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Hint",
+      "ClassName": "TextLabel",
+      "Properties": {
+        "BackgroundTransparency": 1,
+        "Position": {
+          "UDim2": [
+            [
+              0.5,
+              0
+            ],
+            [
+              0,
+              54
+            ]
+          ]
+        },
+        "Size": {
+          "UDim2": [
+            [
+              0.8,
+              0
+            ],
+            [
+              0,
+              30
+            ]
+          ]
+        },
+        "FontFace": {
+          "family": "rbxasset://fonts/families/FredokaOne.json",
+          "weight": "Regular",
+          "style": "Normal"
+        },
+        "TextSize": 22,
+        "TextColor3": [
+          1.0,
+          0.9412,
+          0.8392
+        ],
+        "Text": "",
+        "AnchorPoint": {
+          "Vector2": [
+            0.5,
+            0
+          ]
+        },
+        "Visible": false
+      },
+      "Children": [
+        {
+          "Name": "Outline",
+          "ClassName": "UIStroke",
+          "Properties": {
+            "Color": [
+              0.0784,
+              0.0392,
+              0.0235
+            ],
+            "Thickness": 2
+          }
+        }
+      ]
+    },
+    {
+      "Name": "Banner",
+      "ClassName": "Frame",
+      "Properties": {
+        "BackgroundTransparency": 1,
+        "AnchorPoint": {
+          "Vector2": [
+            0.5,
+            0.5
+          ]
+        },
+        "Position": {
+          "UDim2": [
+            [
+              0.5,
+              0
+            ],
+            [
+              0.27,
+              0
+            ]
+          ]
+        },
+        "Size": {
+          "UDim2": [
+            [
+              0.9,
+              0
+            ],
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        "Visible": false
+      },
+      "Children": [
+        {
+          "Name": "BannerScale",
+          "ClassName": "UIScale",
+          "Properties": {
+            "Scale": 1
+          }
+        },
+        {
+          "Name": "Title",
+          "ClassName": "TextLabel",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  58
+                ]
+              ]
+            },
+            "FontFace": {
+              "family": "rbxasset://fonts/families/FredokaOne.json",
+              "weight": "Regular",
+              "style": "Normal"
+            },
+            "TextSize": 46,
+            "TextColor3": [
+              1.0,
+              0.9412,
+              0.8392
+            ],
+            "Text": ""
+          },
+          "Children": [
+            {
+              "Name": "Outline",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  0.0784,
+                  0.0392,
+                  0.0235
+                ],
+                "Thickness": 2
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Subtitle",
+          "ClassName": "TextLabel",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  58
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  30
+                ]
+              ]
+            },
+            "FontFace": {
+              "family": "rbxasset://fonts/families/FredokaOne.json",
+              "weight": "Regular",
+              "style": "Normal"
+            },
+            "TextSize": 22,
+            "TextColor3": [
+              1.0,
+              0.9412,
+              0.8392
+            ],
+            "Text": ""
+          },
+          "Children": [
+            {
+              "Name": "Outline",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  0.0784,
+                  0.0392,
+                  0.0235
+                ],
+                "Thickness": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "MeltButton",
+      "ClassName": "TextButton",
+      "Properties": {
+        "BackgroundColor3": [
+          0.1333,
+          0.0784,
+          0.0549
+        ],
+        "BackgroundTransparency": 0.12,
+        "BorderSizePixel": 0,
+        "AnchorPoint": {
+          "Vector2": [
+            1,
+            1
+          ]
+        },
+        "Position": {
+          "UDim2": [
+            [
+              1,
+              -120
+            ],
+            [
+              1,
+              -46
+            ]
+          ]
+        },
+        "Size": {
+          "UDim2": [
+            [
+              0,
+              92
+            ],
+            [
+              0,
+              92
+            ]
+          ]
+        },
+        "FontFace": {
+          "family": "rbxasset://fonts/families/FredokaOne.json",
+          "weight": "Regular",
+          "style": "Normal"
+        },
+        "Text": "MELT",
+        "TextSize": 24,
+        "TextColor3": [
+          1.0,
+          0.8039,
+          0.3725
+        ],
+        "Visible": false,
+        "AutoButtonColor": true
+      },
+      "Children": [
+        {
+          "Name": "Corner",
+          "ClassName": "UICorner",
+          "Properties": {
+            "CornerRadius": {
+              "UDim": [
+                0,
+                46
+              ]
+            }
+          }
+        },
+        {
+          "Name": "Stroke",
+          "ClassName": "UIStroke",
+          "Properties": {
+            "Color": [
+              1.0,
+              0.6667,
+              0.1961
+            ],
+            "Thickness": 3,
+            "ApplyStrokeMode": "Border"
+          }
+        }
+      ]
+    },
+    {
+      "Name": "ForgeSign",
+      "ClassName": "BillboardGui",
+      "Properties": {
+        "Size": {
+          "UDim2": [
+            [
+              7,
+              40
+            ],
+            [
+              2.4,
+              20
+            ]
+          ]
+        },
+        "StudsOffsetWorldSpace": [
+          0,
+          6.2,
+          0
+        ],
+        "MaxDistance": 60,
+        "LightInfluence": 0,
+        "ResetOnSpawn": false
+      },
+      "Children": [
+        {
+          "Name": "NextTool",
+          "ClassName": "TextLabel",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0.55,
+                  0
+                ]
+              ]
+            },
+            "FontFace": {
+              "family": "rbxasset://fonts/families/FredokaOne.json",
+              "weight": "Regular",
+              "style": "Normal"
+            },
+            "TextSize": 24,
+            "TextColor3": [
+              1.0,
+              0.9412,
+              0.8392
+            ],
+            "Text": "",
+            "TextScaled": true
+          },
+          "Children": [
+            {
+              "Name": "Outline",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  0.0784,
+                  0.0392,
+                  0.0235
+                ],
+                "Thickness": 2
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Price",
+          "ClassName": "TextLabel",
+          "Properties": {
+            "BackgroundTransparency": 1,
+            "Position": {
+              "UDim2": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0.56,
+                  0
+                ]
+              ]
+            },
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0.42,
+                  0
+                ]
+              ]
+            },
+            "FontFace": {
+              "family": "rbxasset://fonts/families/FredokaOne.json",
+              "weight": "Regular",
+              "style": "Normal"
+            },
+            "TextSize": 20,
+            "TextColor3": [
+              1.0,
+              0.9412,
+              0.8392
+            ],
+            "Text": "",
+            "TextScaled": true
+          },
+          "Children": [
+            {
+              "Name": "Outline",
+              "ClassName": "UIStroke",
+              "Properties": {
+                "Color": [
+                  0.0784,
+                  0.0392,
+                  0.0235
+                ],
+                "Thickness": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
