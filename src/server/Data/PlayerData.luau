@@ -3,6 +3,7 @@
 export type Data = {
 	SchemaVersion: number,
 	Cash: number,
+	ToolTier: number,
 	LastSeenAt: number,
 	Receipts: { [string]: number },
 }
@@ -12,6 +13,7 @@ local PlayerData = {}
 PlayerData.Template = {
 	SchemaVersion = 1,
 	Cash = 0,
+	ToolTier = 1,
 	LastSeenAt = 0,
 	Receipts = {},
 } :: Data
@@ -28,7 +30,7 @@ function PlayerData.Validate(data: any): boolean
 	if type(data) ~= "table" or (data.SchemaVersion ~= nil and data.SchemaVersion ~= 1) then
 		return false
 	end
-	for _, key in { "Cash", "LastSeenAt" } do
+	for _, key in { "Cash", "ToolTier", "LastSeenAt" } do
 		if data[key] ~= nil and not natural(data[key]) then
 			return false
 		end

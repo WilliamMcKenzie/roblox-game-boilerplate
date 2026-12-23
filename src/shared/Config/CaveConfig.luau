@@ -1,0 +1,26 @@
+--!strict
+
+return table.freeze({
+	Width = 48,
+	Height = 16,
+	Depth = 96,
+	RoomLength = 40,
+	LayerThickness = 2.5,
+	CrystalSpacing = 4.5,
+	SideSlope = 1.7,
+	RiseSlope = 2.2,
+	FloorSlope = 0.35,
+	FloorRows = 3,
+	BaseHardness = 1,
+	DepthHardness = 7,
+	LevelHardness = 3,
+	LevelValue = 4,
+	MeltRate = 10,
+	ReachSlack = 7,
+	KeyDepth = 90,
+	KeyHeight = 4,
+	KeyRadius = 6,
+	ResetDelay = 9,
+	RevealFar = 17,
+	RevealNear = 10,
+})

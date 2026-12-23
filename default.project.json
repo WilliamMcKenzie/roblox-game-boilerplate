@@ -1,5 +1,5 @@
 {
-  "name": "Game Boilerplate",
+  "name": "AmberDinos",
   "servePort": 34873,
   "tree": {
     "$className": "DataModel",
@@ -7,21 +7,108 @@
     "ReplicatedStorage": {
       "$ignoreUnknownInstances": true,
       "$path": "src/shared",
-      "Packages": { "$path": "Packages" },
-      "ReplicaClient": { "$path": "vendor/Replica/src/ReplicatedStorage/ReplicaClient.luau" },
-      "ReplicaShared": { "$path": "vendor/Replica/src/ReplicatedStorage/ReplicaShared" }
+      "Packages": {
+        "$path": "Packages"
+      },
+      "ReplicaClient": {
+        "$path": "vendor/Replica/src/ReplicatedStorage/ReplicaClient.luau"
+      },
+      "ReplicaShared": {
+        "$path": "vendor/Replica/src/ReplicatedStorage/ReplicaShared"
+      }
     },
     "ServerScriptService": {
       "$ignoreUnknownInstances": true,
       "$path": "src/server",
-      "ServerPackages": { "$path": "ServerPackages" },
-      "ReplicaServer": { "$path": "vendor/Replica/src/ServerScriptService/ReplicaServer.luau" }
+      "ServerPackages": {
+        "$path": "ServerPackages"
+      },
+      "ReplicaServer": {
+        "$path": "vendor/Replica/src/ServerScriptService/ReplicaServer.luau"
+      }
     },
     "StarterPlayer": {
       "$ignoreUnknownInstances": true,
       "StarterPlayerScripts": {
         "$ignoreUnknownInstances": true,
         "$path": "src/client"
+      },
+      "$properties": {
+        "CameraMaxZoomDistance": 15,
+        "CameraMinZoomDistance": 4,
+        "CharacterWalkSpeed": 18
+      }
+    },
+    "StarterGui": {
+      "$ignoreUnknownInstances": true,
+      "Hud": {
+        "$path": "src/gui/Hud.model.json"
+      }
+    },
+    "Workspace": {
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "StreamingEnabled": false
+      }
+    },
+    "Lighting": {
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "Ambient": [
+          0.0549,
+          0.0471,
+          0.102
+        ],
+        "OutdoorAmbient": [
+          0.0314,
+          0.0314,
+          0.0706
+        ],
+        "Brightness": 0,
+        "ClockTime": 0,
+        "EnvironmentDiffuseScale": 0,
+        "EnvironmentSpecularScale": 0.25,
+        "ExposureCompensation": 0.25,
+        "GlobalShadows": true,
+        "FogColor": [
+          0.0196,
+          0.0196,
+          0.0471
+        ],
+        "FogStart": 40,
+        "FogEnd": 150,
+        "Technology": "Future",
+        "LightingStyle": "Realistic",
+        "PrioritizeLightingQuality": true
+      },
+      "Grade": {
+        "$className": "ColorCorrectionEffect",
+        "$properties": {
+          "Contrast": 0.12,
+          "Saturation": 0.18,
+          "TintColor": [
+            1.0,
+            0.9647,
+            0.9255
+          ]
+        }
+      },
+      "Bloom": {
+        "$className": "BloomEffect",
+        "$properties": {
+          "Intensity": 0.45,
+          "Size": 22,
+          "Threshold": 1.3
+        }
+      }
+    },
+    "MaterialService": {
+      "$ignoreUnknownInstances": true,
+      "Matte": {
+        "$className": "MaterialVariant",
+        "$properties": {
+          "BaseMaterial": "SmoothPlastic"
+        }
       }
     }
   }
